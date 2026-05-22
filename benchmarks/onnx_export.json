@@ -1,0 +1,23 @@
+[
+  {
+    "checkpoint": "/home/felix/.cache/stanza/1.12.0/resources/en/depparse/combined_charlm.pt",
+    "model_name": "depparse",
+    "size_mb": 135.70891952514648,
+    "export_success": false,
+    "export_path": null
+  },
+  {
+    "checkpoint": "/home/felix/.cache/stanza/1.12.0/resources/en/ner/ontonotes-ww-multi_charlm.pt",
+    "model_name": "ner",
+    "size_mb": 62.6816463470459,
+    "export_success": false,
+    "export_path": null
+  },
+  {
+    "checkpoint": "/home/felix/.cache/stanza/1.12.0/resources/en/pos/combined_charlm.pt",
+    "model_name": "pos",
+    "size_mb": 36.85942268371582,
+    "export_success": false,
+    "export_path": null
+  }
+]

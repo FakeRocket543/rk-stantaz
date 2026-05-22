@@ -1,0 +1,16 @@
+{
+  "charlm_fwd": {
+    "pt_ms": 224.5949387550354,
+    "onnx_ms": 36.13553047180176,
+    "speedup": 6.215349154215332
+  },
+  "charlm_bwd": {
+    "pt_ms": 245.64098119735718,
+    "onnx_ms": 36.636221408843994,
+    "speedup": 6.70486670707966
+  },
+  "pipeline_baseline_ms": 1924.69957669576,
+  "pipeline_patched_ms": 474.7522036234538,
+  "pipeline_speedup": 4.054114045192134,
+  "correctness_ok": true
+}

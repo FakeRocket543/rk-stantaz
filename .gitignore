@@ -1,0 +1,16 @@
+# ONNX/RKNN model files (too large for git)
+onnx/*.onnx
+onnx/*.rknn
+rknn/*.rknn
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data artifacts
+data/raw/
+data/processed/
+
+# OS
+.DS_Store

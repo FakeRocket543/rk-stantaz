@@ -1,0 +1,21 @@
+{
+  "ner": {
+    "export": false,
+    "error": "cannot import name 'MultiVocab' from 'stanza.models.common.vocab' (/home/felix/stanza-test/lib/python3.12/site-packages/stanza/models/common/vocab.py)"
+  },
+  "pos": {
+    "export": false,
+    "error": "'NoneType' object is not subscriptable"
+  },
+  "pipeline_pytorch": {
+    "texts": 5,
+    "mean_ms": 2205.130434036255,
+    "per_text_ms": [
+      2554.8441410064697,
+      1370.9259033203125,
+      3219.6598052978516,
+      2840.9926891326904,
+      1039.2296314239502
+    ]
+  }
+}

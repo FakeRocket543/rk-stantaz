@@ -1,0 +1,11 @@
+{
+  "charlm_subgraph": {
+    "pt_ms": 188.80146741867065,
+    "onnx_ms": 38.45402002334595,
+    "speedup": 4.909797917202071,
+    "mb": 17.957093238830566
+  },
+  "pipeline_baseline_ms": 2003.7131468454998,
+  "pipeline_patched_ms": 531.9390932718912,
+  "pipeline_speedup": 3.7668093437557095
+}
