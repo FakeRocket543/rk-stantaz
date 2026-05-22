@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "ner": 1904.1,
+    "dep": 2188.8
+  },
+  "patched_charlm_plus_parserlstm": {
+    "ner": 520.2,
+    "dep": 654.8
+  },
+  "speedup": {
+    "ner": 3.66,
+    "dep": 3.34
+  },
+  "correctness_ner": true,
+  "correctness_dep": true
+}

@@ -1,0 +1,6 @@
+{
+  "dep_baseline": 2189.6,
+  "dep_patched_parserlstm_onnx_per_layer": 2094.2,
+  "speedup": 1.05,
+  "correctness_all_match": true
+}
