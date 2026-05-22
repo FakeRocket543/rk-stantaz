@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "ner_ms_per_text": 1948.573637008667,
+    "dep_ms_per_text": 2219.8344230651855
+  },
+  "charlm_onnx": {
+    "ner_ms_per_text": 512.333345413208,
+    "dep_ms_per_text": 777.0934740702311
+  },
+  "speedup": {
+    "ner": 3.8,
+    "dep": 2.86
+  }
+}
