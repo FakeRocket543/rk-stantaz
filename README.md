@@ -16,5 +16,5 @@ CPU ONNX Runtime acceleration for Stanza NLP on NanoPi M6 (RK3588S).
 ## Repo
 
 ```
-ssh://git@git.lcn.tw:2222/felix/rk-stantaz.git
+ssh://git@github.com:FakeRocket543/rk-stantaz.git
 ```
